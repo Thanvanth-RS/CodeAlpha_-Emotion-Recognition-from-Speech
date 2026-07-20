@@ -1,0 +1,6 @@
+{
+  "name": "Speech Emotion Recognition Studio",
+  "description": "An interactive speech emotion recognition suite featuring live MFCC feature extraction, CNN/LSTM neural network simulation, and high-fidelity vocal analysis using Gemini AI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
